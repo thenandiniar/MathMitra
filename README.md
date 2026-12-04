@@ -12,6 +12,9 @@
 <a href="https://math-mitra.vercel.app">
   <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Visit_MathMitra-7C3AED?style=for-the-badge" />
 </a>
+<a href="https://drive.google.com/file/d/1LtaNK44Ip99K76KGeqIcgCEN8A2wvDUT/view?usp=sharing">
+  <img src="https://img.shields.io/badge/▶_DEMO_VIDEO-Watch_Now-EA4335?style=for-the-badge&logo=google-drive&logoColor=white" />
+</a>
 <a href="https://mathmitra-1.onrender.com/docs">
   <img src="https://img.shields.io/badge/API-Documentation-0891B2?style=for-the-badge" />
 </a>
@@ -28,6 +31,12 @@
 </div>
 
 ---
+
+## 🎬 Demo Video
+
+Watch the MathMitra demonstration:
+
+**[▶ Watch MathMitra Demo on Google Drive](https://drive.google.com/file/d/1LtaNK44Ip99K76KGeqIcgCEN8A2wvDUT/view?usp=sharing)**
 
 ## 💡 About MathMitra
 
@@ -295,10 +304,3 @@ MathMitra is a prototype focused on handwritten Class 10 mathematics workflows. 
 **MathMitra — Making mathematics more understandable, one step at a time.**
 
 </div>
-
-## Demo Video
-
-Watch the MathMitra demonstration:
-
-[? Watch MathMitra Demo](https://drive.google.com/file/d/1LtaNK44Ip99K76KGeqIcgCEN8A2wvDUT/view?usp=sharing)
-
