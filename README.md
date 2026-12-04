@@ -295,3 +295,10 @@ MathMitra is a prototype focused on handwritten Class 10 mathematics workflows. 
 **MathMitra — Making mathematics more understandable, one step at a time.**
 
 </div>
+
+## Demo Video
+
+Watch the MathMitra demonstration:
+
+[? Watch MathMitra Demo](https://drive.google.com/file/d/1LtaNK44Ip99K76KGeqIcgCEN8A2wvDUT/view?usp=sharing)
+
